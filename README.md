@@ -10,7 +10,7 @@ This repository implements 3C-Search for the experiments in Section 5 of the fol
 ```text
 orthogonality/   Weighted orthogonal Procrustes, including the zero-acceleration variant
 fixed_rank/      Weighted fixed-rank matrix approximation
-bounded_rank/    Weighted bounded-rank approximation with a skew penalty and zero start
+bounded_rank/    Weighted bounded-rank approximation with a skew penalty
 ```
 
 ## Dependencies
