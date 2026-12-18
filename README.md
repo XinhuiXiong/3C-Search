@@ -4,6 +4,7 @@ This repository implements 3C-Search for the experiments in Section 5 of the fol
 
 > *Curvilinear search via constraint curvature*  
 > Xinhui Xiong, Bin Gao, and P.-A. Absil
+
 > <https://arxiv.org/abs/2612.29158>
 
 ## Repository Layout
